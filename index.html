@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luiz & Juliano - Hamburgueria Artesanal</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/hero.js"></script>
+    <script src="components/menu-card.js"></script>
+    <script src="components/footer.js"></script>
+</head>
+<body class="bg-amber-50">
+    <custom-navbar></custom-navbar>
+    <custom-hero></custom-hero>
+
+    <main class="container mx-auto px-4 py-12">
+        <section class="mb-16">
+            <h2 class="text-4xl font-bold text-center mb-8 text-amber-800">Nosso Cardápio</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <custom-menu-card 
+                    title="Clássico L&J" 
+                    price="R$ 29,90" 
+                    description="Pão brioche, hambúrguer 180g, queijo cheddar, alface, tomate e molho especial"
+                    image="http://static.photos/food/640x360/1">
+                </custom-menu-card>
+                <custom-menu-card 
+                    title="Bacon Supreme" 
+                    price="R$ 34,90" 
+                    description="Pão australiano, hambúrguer 200g, queijo emental, bacon crocante, cebola caramelizada"
+                    image="http://static.photos/food/640x360/2">
+                </custom-menu-card>
+                <custom-menu-card 
+                    title="Vegetariano Gourmet" 
+                    price="R$ 27,90" 
+                    description="Pão integral, hambúrguer de grão de bico, queijo coalho, rúcula e abacate"
+                    image="http://static.photos/food/640x360/3">
+                </custom-menu-card>
+            </div>
+        </section>
+
+        <section class="bg-amber-100 rounded-lg p-8 mb-16">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl font-bold mb-4 text-amber-800">Nossa História</h2>
+                <p class="text-lg mb-6 text-amber-900">
+                    Luiz e Juliano começaram com um sonho e uma churrasqueira no quintal. Hoje, transformamos carnes selecionadas em obras-primas gastronômicas. Cada hambúrguer é feito com amor e ingredientes 100% artesanais.
+                </p>
+                <a href="#" class="inline-block bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 px-6 rounded-full transition duration-300">
+                    Conheça nossa trajetória
+                </a>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-4xl font-bold text-center mb-8 text-amber-800">Nossas Redes</h2>
+            <div class="flex justify-center space-x-6">
+                <a href="#" class="bg-amber-600 text-white p-4 rounded-full hover:bg-amber-700 transition duration-300">
+                    <i data-feather="instagram"></i>
+                </a>
+                <a href="#" class="bg-amber-600 text-white p-4 rounded-full hover:bg-amber-700 transition duration-300">
+                    <i data-feather="facebook"></i>
+                </a>
+                <a href="#" class="bg-amber-600 text-white p-4 rounded-full hover:bg-amber-700 transition duration-300">
+                    <i data-feather="whatsapp"></i>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script>
+        feather.replace();
+    </script>
+    <script src="script.js"></script>
+<script src="https://huggingface.co/deepsite/deepsite-badge.js"></script>
+</body>
+</html>
